@@ -490,7 +490,7 @@ div[data-baseweb="select"] > div { border-radius: 6px !important; }
     transform: scale(0.95);
 }
 
-/* Hide the hidden st.chat_input widget (rendered by Streamlit, triggered by JS) */
+/* Hide the hidden st.chat_input widget (triggered by JS) */
 div[data-testid="stChatInput"] {
     display: none !important;
 }

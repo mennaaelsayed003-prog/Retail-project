@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment
+.env
+*.env.local
+
+# Streamlit
+.streamlit/
+streamlit.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.postgres-data/
+
+# Logs
+*.log
+
+# Data files (large, generated, or sensitive)
+*.csv
+*.parquet
+*.crc
+*.zip
+*.pbix
+*.pdf
+data/
+
+# Temp / debug files
+tmp_*.py

@@ -1,0 +1,18 @@
+{
+    "folders": [
+        {
+            "path": ".",
+            "name": "Retail Dashboard"
+        },
+        {
+            "path": "..",
+            "name": "Platform Root"
+        }
+    ],
+    "settings": {
+        "files.associations": {
+            "*.css": "css"
+        },
+        "python.defaultInterpreterPath": "${workspaceFolder:Retail Dashboard}/../.venv/Scripts/python.exe"
+    }
+}

@@ -82,8 +82,8 @@ def load_dim_date():
       FROM staging.stg_orders
     ), inventory_bounds AS (
       SELECT
-        MIN(last_updated) AS min_inventory_date,
-        MAX(last_updated) AS max_inventory_date
+        MIN(last_updated::date) AS min_inventory_date,
+        MAX(last_updated::date) AS max_inventory_date
       FROM staging.stg_inventory
     ), date_bounds AS (
       SELECT

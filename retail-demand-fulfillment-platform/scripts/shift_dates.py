@@ -104,9 +104,16 @@ def subtract_one_year_from_all_dates(filepath):
     print(f"Shifted back: {filepath}")
 
 def main():
+    # Each original year gets a uniform offset of +7 so it lands in 2021-2024,
+    # preserving the 4-year contiguous span of the original Superstore data.
     year_map = {
-        2014: 10, 2015: 9, 2016: 8, 2017: 7, 2018: 6,
-        2022: 2, 2023: 1
+        2014: 7,   # 2014 → 2021
+        2015: 7,   # 2015 → 2022
+        2016: 7,   # 2016 → 2023
+        2017: 7,   # 2017 → 2024
+        2022: 2,   # 2022 → 2024
+        2023: 1,   # 2023 → 2024
+        2018: 7,   # 2018 → 2025 (fallback)
     }
 
     files = [
